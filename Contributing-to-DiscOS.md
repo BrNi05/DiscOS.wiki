@@ -53,7 +53,7 @@ Thank you for your interest in contributing. This Wiki page should help guide yo
 
 ## **Security auditing**
 - DiscOS effectively has root privileges on the host system. Because of this, discovering and reporting vulnerabilities is especially important.
-- Please check out the [Security Policy](https://github.com/BrNi05/DiscOS?tab=security-ov-file) for more details and guidelines on responsible disclosure.
+- Please check out the [Security Policy](https://github.com/BrNi05/DiscOS/blob/main/SECURITY.md) for more details and guidelines on responsible disclosure.
 
 ## **Community**
 - User opinion is key for development. By answering polls [here](https://github.com/BrNi05/DiscOS/discussions/categories/polls) you can help shape the future releases of DiscOS.
