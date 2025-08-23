@@ -25,6 +25,10 @@ Thank you for your interest in contributing. This Wiki page should help guide yo
       git rebase upstream/main
       ```
     - Create a feature branch: `git checkout -b my-feature main`.
+    - Install `nvm` and `npm`. [This](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) tutorial can be helpful.
+      - On Windows, `nvm` installer will suggest `AppData/Local/nvm` as install path, but choose `AppData/Roaming/nvm` instead.
+      - Install and use the latest LTS release of Node.
+      - On Windows use `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned` command in VSCode terminal (that defaults to PowerShell) to use `npm` commands.
     - Set up you local project: use `npm install` and see `package.json` for additional scripts to use. Create your `.env`.
     - Code, have fun, and commit your changes to your feature branch.
       - Commits serve as logical units - group related changes together.
