@@ -12,11 +12,11 @@
    > If you plan to use the bot on more than 100 servers, provide a link for [Terms of Service](https://github.com/BrNi05/DiscOS/blob/main/.github/TERMS_OF_SERVICE.md) and [Privacy Policy](https://github.com/BrNi05/DiscOS/blob/main/.github/PRIVACY_POLICY.md).
 
 4. Select **Installation** on the sidebar. Set **Install Link** to **None**.
-   > The install link to use instead: `https://discord.com/oauth2/authorize?client_id=......&permissions=277092625408&scope=bot%20applications.commands`
+   > The install link to use instead: `https://discord.com/oauth2/authorize?client_id=......&permissions=2214718464&scope=bot%20applications.commands`
    
    > Replace `......` with your **Application ID**.
    
-   > 277092625408 is the permission integer. You will see what does it map to when joining the bot to a server.
+   > 2214718464 is the permission integer. You will see what permissions does it mean when joining the bot to a server.
 
 5. Select **Bot** on the sidebar.
    - Upload an icon and banner. You can use [these](https://github.com/BrNi05/DiscOS/tree/main/media).
