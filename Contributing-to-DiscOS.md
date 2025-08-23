@@ -19,6 +19,7 @@ Thank you for your interest in contributing. This Wiki page should help guide yo
   - Add upstream remote: `git remote add upstream https://github.com/BrNi05/DiscOS.git`.
   - Making changes:
     - Rebase your local branches against upstream `main`, so you will have the latest changes from this repo:
+
       ```
       git fetch --all
       git rebase upstream/main
@@ -35,6 +36,7 @@ Thank you for your interest in contributing. This Wiki page should help guide yo
     - Push your local feature branch to your remote fork: `git push --set-upstream origin my-feature`.
     - On GitHub, create a new PR against the upstream `main` branch.
     - Once your PR is merged, it's good to stay up-to-date:
+
       ```
       git fetch --all
       git checkout main
