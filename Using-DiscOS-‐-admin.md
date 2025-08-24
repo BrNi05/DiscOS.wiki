@@ -90,4 +90,4 @@ Your `.env` file will be set up by the [install script](https://github.com/BrNi0
 
 # User commands
 
-DiscOS admins can use all [user commands](https://github.com/BrNi05/DiscOS/wiki/Using-DiscOS-%E2%80%90-user). Be sure to check out linked docs as well.
+DiscOS admins can use all [user commands](https://github.com/BrNi05/DiscOS/wiki/Using-DiscOS-%E2%80%90-user). Check out the linked docs as well.
