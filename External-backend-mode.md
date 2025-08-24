@@ -2,7 +2,7 @@
 
 As mentioned in the [Privacy Policy](https://github.com/BrNi05/DiscOS/blob/main/.github/PRIVACY_POLICY.md), using an external backend (EB) is one way to keep the source code untouched, so not creating a different product but adding more functions. This way, the [Terms of Service](https://github.com/BrNi05/DiscOS/blob/main/.github/TERMS_OF_SERVICE.md) still applies for your instance, and you can reference it on [Discord Developer Portal](https://discord.com/developers/applications).
 
-However, there is a much more relevant use case for EB mode: if you want to host DiscOS on a different server than the one you want to control, you’ll need to use EB mode. An other relevant use case is if you need some additional response or auth features.
+However, there are much more relevant use cases for EB mode. For example, if you want to host DiscOS on a different server than the one you wish to control, EB mode is necessary. Similarly, if you choose to use the official DiscOS Docker image, you will most likely want to access the host rather than the container. Another relevant scenario is when you require additional response or authentication features that the built-in backend cannot provide.
 
 > Feel free to [open](https://github.com/BrNi05/DiscOS/issues) **Feature Request** tickets if you miss some functionality from DiscOS backend.
 
@@ -11,6 +11,8 @@ In the following, I will present an example NestJS EB implementation. DiscOS exp
 **DiscOS has a built-in security feature to defend against command spoofing attacks. In standalone mode, this type of attack is basically impossible, but in EB mode, if the EB endpoints are accessible by any client other than DiscOS, command spoofing is a real security issue, potentially leading to a malicious actor gaining root privileges on your server. As you will see below, this security feature uses an IPC server, so it can only be used if DiscOS and the EB is on the same machine. In not, then your EB cannot use this security feature and you should protect it's endpoints using other solutions (eg. IP whitelist, MAC-filtering, ufw rules, etc.).**
 
 > Using this security feature is optional, but recommended.
+
+> Fortunately, when running DiscOS in a Docker container, it is possible (and advised) to mount the socket in the container, so the backend can use the command validation feature. The install script will guide you through.
 
 > The reason why DiscOS uses an IPC server, instead of a webserver (that would solve this problem) is that this way there is no need for an open a port for inbound connections. Using a WebSocket would partially address this problem, but it would also introduce the need for opening ports, now on the EB server. One of the founding ideas was to make DiscOS as networking-friendly as possible, and these solutions would violate this core concept. For the vast majority of use cases, however, standalone mode is more than sufficient.
 
