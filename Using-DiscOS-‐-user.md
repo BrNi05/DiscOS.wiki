@@ -67,3 +67,7 @@ Use this command to gather information about the state of DiscOS and the host. I
 The current DiscOS configuration values are listed here, so you’ll know what behavior to expect during different operations.
 
 > **hide**: Ephemeral reply (default) or not.
+
+# Further reading
+
+To better understand DiscOS workflows and functions, you are encouraged to read the [admin docs](https://github.com/BrNi05/DiscOS/wiki/Using-DiscOS-%E2%80%90-admin) and the [.env.example](https://github.com/BrNi05/DiscOS/blob/main/.env.example) file which contains important config variables.
