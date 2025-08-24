@@ -18,6 +18,8 @@ In the following, I will present an example NestJS EB implementation. DiscOS exp
 
 > Using the slash command `/admos safemode enabled: false`, command validation can be temporarily disabled.
 
+**You are encouraged to check out the [networking documentation](https://github.com/BrNi05/DiscOS/wiki/Networking) as well.**
+
 # Example - Module
 
 ```ts
@@ -306,7 +308,7 @@ export function commandValidator(user: string, command: string): Promise<boolean
 
 As you can see, DiscOS exports types and constants, so your backend can be fully type-safe — making development smooth and hassle-free.
 
-## Conclusion
+# Conclusion
 
 Feel free to [open](https://github.com/BrNi05/DiscOS/issues) **Feature Request** tickets if you miss some functionality from DiscOS backend.
 
