@@ -12,7 +12,7 @@ In the following, I will present an example NestJS EB implementation. DiscOS exp
 
 > Using this security feature is optional, but recommended.
 
-> Fortunately, when running DiscOS in a Docker container, it is possible (and advised) to mount the socket in the container, so the backend can use the command validation feature. The install script will guide you through.
+> Fortunately, when running DiscOS in a Docker container, it is possible (and advised) to mount the socket in the container, so the backend can use the command validation feature - assuming the backend is running on the server where Docker is. The install script will guide you through.
 
 > The reason why DiscOS uses an IPC server, instead of a webserver (that would solve this problem) is that this way there is no need for an open a port for inbound connections. Using a WebSocket would partially address this problem, but it would also introduce the need for opening ports, now on the EB server. One of the founding ideas was to make DiscOS as networking-friendly as possible, and these solutions would violate this core concept. For the vast majority of use cases, however, standalone mode is more than sufficient.
 
