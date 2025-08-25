@@ -2,7 +2,7 @@
 
 DiscOS includes powerful admin features that let you manage both your server and DiscOS itself.
 
-> IMPORTANT: A DiscOS admin has root privileges on the host system. In the following, assume that a DiscOS admin is also a host admin. Naturally, a host admin could grant themselves DiscOS admin permissions, so in practice, the two types of admin are largely interchangeable.
+> ⚠️ A DiscOS admin has root privileges on the host system. In the following, assume that a DiscOS admin is also a host admin. Naturally, a host admin could grant themselves DiscOS admin permissions, so in practice, the two types of admin are largely interchangeable.
 
 All admin commands receive an ephemeral reply from DiscOS, visible only to you. This safety feature helps prevent accidental disclosure of sensitive information.
 
