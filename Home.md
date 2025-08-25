@@ -2,7 +2,7 @@
 
 DiscOS is a secure interaction bridge between Discord and Linux servers, letting admins manage and users access their machines effortlessly. It’s easier to set up than SSH, and offers a richer set of features than traditional remote desktop solutions.
 
-## Features
+# Features
 
 **You can use `/dcos` slash commands to:**
 
@@ -45,21 +45,21 @@ DiscOS is a secure interaction bridge between Discord and Linux servers, letting
 - Files are sent over HTTPS through Discord CDN. The URL is not recorded, so only you can see what was sent
 - The Discord API and Discord.js are used by millions of bots and users - DiscOS is built on a solid and reliable foundation
 
-## Limitations
+# Limitations
 
 - Commands that are interactive (require user input) are not supported
 - Discord API limitations apply
 - Each command runs a fresh login shell, so no environment, working directory, or state is preserved between executions
 - Shell initialization files for interactive, non-login shells (e.g. `.bashrc`, `.zshrc`) are not read (but there is a workaround)
 
-## Ways to use
+# Ways to use
 
 - As a Systemd service
 - As an `npm` package
 - In a Docker container (**non-rootless mode**)
 - Compile the code and create an own solution
 
-## Notice
+# Notice
 
 Using DiscOS means you’re cool with the [Terms of Service](https://github.com/BrNi05/DiscOS/blob/main/.github/TERMS_OF_SERVICE.md) and the [Privacy Policy](https://github.com/BrNi05/DiscOS/blob/main/.github/PRIVACY_POLICY.md).
 
