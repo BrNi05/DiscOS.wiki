@@ -19,3 +19,5 @@ On the Discord server, create a channel on which you want to use DiscOS commands
 The rest of the setup process is automated. You can use the install script and by submitting data when promted, all files are going to be generated for you. Let's roll!
 
 On the server you want DiscOS to run: `curl -fsSL https://raw.githubusercontent.com/BrNi05/DiscOS/main/setup/install.sh | sudo bash`.
+
+> DiscOS can be hosted in several different ways. For detailed information about releases and installation options, check out the [releases wiki](https://github.com/BrNi05/DiscOS/wiki/Releases).
